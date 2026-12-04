@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-03T15:55:59.199Z",
- "testees": 294,
+ "maj": "2026-12-04T10:41:44.632Z",
+ "testees": 295,
  "fixes": {
   "caraibes": {
    "urls": [
@@ -57,16 +57,13 @@
   },
   "inter": {
    "urls": [
-    "https://icecast.radiofrance.fr/franceinter-midfi.mp3",
-    "https://direct.franceinter.fr/live/franceinter-midfi.mp3",
-    "https://icecast.radiofrance.fr/franceinter-hifi.aac"
+    "https://icecast.radiofrance.fr/franceinter-midfi.mp3"
    ],
    "principal": true
   },
   "info": {
    "urls": [
-    "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
-    "https://icecast.radiofrance.fr/franceinfo-lofi.aac"
+    "https://icecast.radiofrance.fr/franceinfo-midfi.mp3"
    ],
    "principal": true
   },
@@ -166,7 +163,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-3fb39881-cf61-11e8-a54a-52543be04c81",
@@ -183,7 +180,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-9a2c072e-fda1-4b31-ae42-599fd6eb2902",
@@ -200,7 +197,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-bf6d4aec-27d6-4ae8-845e-00449488d947",
@@ -218,7 +215,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-784881e9-0835-4f41-8487-d5da19c709b9",
@@ -234,7 +231,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-07990ba9-401a-4059-b0fc-a01e873ba85c",
@@ -250,7 +247,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-25c64b81-7d1d-4f1f-aed6-03a312073341",
@@ -266,7 +263,7 @@
    "pays": "HT",
    "codec": "AAC+",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-2c833ee4-1104-40eb-92d6-994fc9b0edf9",
@@ -285,7 +282,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-48e1242a-45f8-4263-86bf-21d4886e42ab",
@@ -303,7 +300,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-b63f7c1c-4851-4536-a559-92df0b7e95a5",
@@ -313,13 +310,13 @@
    ],
    "site": "https://radio-humilite-2-3-4.e-monsite.com/",
    "favicon": "https://static.e-monsite.com/manager/e-monsite.com/im/favicon.png",
-   "votes": 199,
+   "votes": 200,
    "tags": [],
    "ville": "Port-au-Prince",
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-26d6622a-bc5c-444f-bf89-9779df88b20a",
@@ -335,7 +332,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-4aac09d9-cc2b-4a3b-980b-1dbe02962bfd",
@@ -355,7 +352,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-8cddbb0c-73e6-4290-b52b-fdf391e8abef",
@@ -373,7 +370,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-48cb593c-2a9b-4258-bad3-0478b0e0eb70",
@@ -390,7 +387,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-e74d44c2-8a56-40a5-883d-ba9e329a7c27",
@@ -425,7 +422,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-64f7fd84-fd02-4a27-acaa-98e264211d4a",
@@ -443,7 +440,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-137fa962-fb10-4286-894e-6e6ed780883c",
@@ -461,7 +458,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-b34a34e3-2fe2-4836-b906-f22c435b9cf6",
@@ -478,7 +475,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-f33d5e1c-6135-11ea-be63-52543be04c81",
@@ -494,7 +491,7 @@
    "pays": "",
    "codec": "MP3",
    "debit": 0,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-5d97af74-e4df-4ac4-bec4-002d26f1eadd",
@@ -510,7 +507,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-9090b5f8-a2d3-4774-ac27-776676632c06",
@@ -528,7 +525,7 @@
    "pays": "HT",
    "codec": "AAC+",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7e9e4c3f-9692-4c62-af52-6437ad9cbbc1",
@@ -550,7 +547,7 @@
    "pays": "GP",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-e4576123-9cb3-4371-a391-169a3e422a73",
@@ -566,7 +563,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-033c7983-31f9-4470-a582-fa70dee478d3",
@@ -603,7 +600,7 @@
    "pays": "BE",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-ce516ac3-13e2-4259-88a0-69f033593818",
@@ -625,7 +622,49 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
+  },
+  {
+   "id": "rb-35fe3b5b-be2e-4b12-90e9-0af247e8decc",
+   "n": "Radio Télé Amazone 90.9 FM",
+   "urls": [
+    "https://stream.zeno.fm/vtykp2narmzuv"
+   ],
+   "site": "",
+   "favicon": "https://ui-avatars.com/api/?name=Radio+T%C3%A9l%C3%A9+Amazone+90.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+   "votes": 1,
+   "tags": [
+    "central-america",
+    "haiti",
+    "ht"
+   ],
+   "ville": "Haiti",
+   "pays": "HT",
+   "codec": "MP3",
+   "debit": 128,
+   "ok": "2026-12-04T10:41:44.632Z"
+  },
+  {
+   "id": "rb-6d029126-6bad-4b7c-a580-1c2529ead3cb",
+   "n": "Radio Television Haitiana",
+   "urls": [
+    "https://stream.zeno.fm/fcckxk7g7s8uv",
+    "https://stream.zeno.fm/1x6xtk7g7s8uv"
+   ],
+   "site": "",
+   "favicon": "https://ui-avatars.com/api/?name=Radio+Television+Haitiana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+   "votes": 1,
+   "tags": [
+    "new york",
+    "ny",
+    "united states",
+    "usa"
+   ],
+   "ville": "New York",
+   "pays": "US",
+   "codec": "MP3",
+   "debit": 128,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-evangelique-d-haiti-r-e-h",
@@ -643,7 +682,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-99-news-haiti",
@@ -661,7 +700,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-ac-radio-haiti",
@@ -680,7 +719,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-aloayitifm",
@@ -698,7 +737,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-ccc623ed-1241-4f6e-bf9e-a69ae2e6a71b",
@@ -718,7 +757,7 @@
    "pays": "DO",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-anamhaiti",
@@ -736,7 +775,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-ayiti-konekte",
@@ -754,7 +793,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-ayitimizikradio",
@@ -772,7 +811,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-bethany-haitian-lead-by-pastor-idalbert-lucas",
@@ -790,7 +829,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-blague",
@@ -808,25 +847,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
-  },
-  {
-   "id": "rb-zeno-blague-pou-rire",
-   "n": "BLAGUE POU RIRE",
-   "urls": [
-    "https://stream.zeno.fm/sp484c4wgkhvv"
-   ],
-   "site": "https://zeno.fm/radio/blague-pou-rire/",
-   "favicon": "https://images.zeno.fm/Jl16AnGQk5SNg2xiwzhLclGqupDPEvxaPuLEQ3o0zCg/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0kwWnZ5eGdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0kwYWVad3dzTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY1ODM4MjI3MzAwMA",
-   "votes": 0,
-   "tags": [
-    "Comedy"
-   ],
-   "ville": "",
-   "pays": "HT",
-   "codec": "",
-   "debit": 128,
-   "ok": "2026-11-30T17:06:28.827Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-cross-fm-haiti",
@@ -844,7 +865,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-digitech-fm-haiti",
@@ -880,7 +901,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-fgm-radio-haiti",
@@ -898,7 +919,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-cbc7c290-5540-438f-8092-447daceb9bab",
@@ -919,7 +940,7 @@
    "pays": "US",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-fm-kompakt",
@@ -937,7 +958,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-gazette-haiti-news",
@@ -955,7 +976,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-e9bca7ae-2c9c-4d92-b4fd-269f763512dd",
@@ -975,7 +996,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-grace-haiti-fm",
@@ -993,7 +1014,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haiti-beat",
@@ -1012,25 +1033,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
-  },
-  {
-   "id": "rb-zeno-haiti-inter",
-   "n": "Haiti inter",
-   "urls": [
-    "https://www.radioking.com/play/haiti-inter"
-   ],
-   "site": "https://zeno.fm/radio/haiti-inter/",
-   "favicon": "https://images.zeno.fm/sIpcWJoUG6tgiHQiddC2pTwONOr9SngAJVeK-prV3Cg/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMDU3ZDc5MzQtNTE3Ni00MmI2LThlMGUtYzM5NzkzNDFjYTdiL2ltYWdlLz91PTE3MzM5OTIyNDgwMDA",
-   "votes": 0,
-   "tags": [
-    "General"
-   ],
-   "ville": "",
-   "pays": "",
-   "codec": "",
-   "debit": 128,
-   "ok": "2026-12-01T09:58:59.475Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haiti-mouvement-pour-la-paix-radio",
@@ -1048,7 +1051,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haiti-musique-2-0-master-input-station",
@@ -1066,7 +1069,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haitian-christian-church",
@@ -1084,7 +1087,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haitian-hit-promo-hhp",
@@ -1103,7 +1106,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haitian-internationale-medias",
@@ -1121,7 +1124,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haitian-public-radio-hpr",
@@ -1139,7 +1142,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-haitian-slogan",
@@ -1157,7 +1160,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-hmi-radio",
@@ -1194,7 +1197,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-infocompas-live-radio",
@@ -1212,7 +1215,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 112,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-kompalive",
@@ -1230,7 +1233,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-kreyol509",
@@ -1248,7 +1251,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-lakay-radio",
@@ -1266,7 +1269,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-lakaygroup",
@@ -1284,7 +1287,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-lakayrandy-station-97-1-wow-fm",
@@ -1302,7 +1305,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-looloobeatsfactory-tixm",
@@ -1320,7 +1323,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-love-radio-haiti",
@@ -1338,7 +1341,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-dde81cef-243a-47a4-84c0-7b6869fb32e6",
@@ -1358,7 +1361,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-maghorizonhaiti",
@@ -1376,7 +1379,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-mfm-haiti-96-9",
@@ -1394,7 +1397,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7c0cefe6-19f6-4c77-a414-9f00089bfd2a",
@@ -1416,7 +1419,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-nago-konpa-fm",
@@ -1434,7 +1437,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-nago-rap-kreyol-fm",
@@ -1452,7 +1455,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-new-york-kreyol-fm-nyk-fm",
@@ -1470,7 +1473,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-nostalgie-fm-haiti",
@@ -1488,7 +1491,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-d08b2bc2-f846-4f7d-ac3c-86a9d08c59be",
@@ -1509,7 +1512,7 @@
    "pays": "US",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-nykfm-new-york-kreyol",
@@ -1527,7 +1530,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-orchestre-tropicana-dhaiti-radio",
@@ -1545,7 +1548,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-850bde7d-e08c-4d1a-b2ac-c28c135e5e53",
@@ -1565,7 +1568,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-pdt-rtv-kreyol",
@@ -1583,7 +1586,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-philayiti",
@@ -1601,7 +1604,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-planete-radio-haiti",
@@ -1619,7 +1622,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-port-salut-fm-105-9-la-voix-de-la-cote-sud-haiti",
@@ -1637,7 +1640,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-239-haiti",
@@ -1655,7 +1658,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radioadventistebethanie",
@@ -1673,7 +1676,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 80,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-ambiance-fm-96-3",
@@ -1708,8 +1711,8 @@
    "ville": "",
    "pays": "HT",
    "codec": "",
-   "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "debit": 128,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-ayiti-leve",
@@ -1727,7 +1730,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-bethel-haiti-105-7-fm",
@@ -1745,7 +1748,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-boss-haiti",
@@ -1763,7 +1766,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-brillant-haiti",
@@ -1781,7 +1784,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-canalplushaiti",
@@ -1799,7 +1802,25 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
+  },
+  {
+   "id": "rb-zeno-radio-capricorn-haiti",
+   "n": "Radio Capricorn Haiti",
+   "urls": [
+    "https://stream.zeno.fm/qzcsnwxsiyptv"
+   ],
+   "site": "https://zeno.fm/radio/radio-capricorn-haiti/",
+   "favicon": "https://images.zeno.fm/Aud0TmdW6r2zXS7NDZ4nAm8bGHN1xnJiWzNJc-i2x70/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMmQ0MjI5MjUtZDFjYy00NTdlLTkzZTQtOGJiNWVjOTk3MTE5L2ltYWdlLz91PTE3OTM5ODE0MjQwMDA",
+   "votes": 0,
+   "tags": [
+    "Music"
+   ],
+   "ville": "",
+   "pays": "HT",
+   "codec": "",
+   "debit": 128,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-cemes-haiti",
@@ -1817,7 +1838,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rcm1047",
@@ -1835,7 +1856,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-c9303c25-4075-407e-a204-5683a92b79f8",
@@ -1855,7 +1876,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-commerciale-dhaiti",
@@ -1891,7 +1912,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-djabolo-ginen",
@@ -1909,7 +1930,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-eben-ezerjacmel",
@@ -1927,7 +1948,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-eclat-internationale-haiti",
@@ -1945,7 +1966,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-empav-lakay",
@@ -1963,7 +1984,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-ephata-jacmel",
@@ -1981,7 +2002,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-evangelique-haiti1",
@@ -1999,7 +2020,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-fantastic-fm-haiti",
@@ -2037,7 +2058,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-fenique-inter-103-5-fm-stereo-from-cap-haitien-haiti",
@@ -2055,7 +2076,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-galaxie",
@@ -2073,7 +2094,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-galaxie-tunein",
@@ -2091,7 +2112,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-genistar",
@@ -2109,7 +2130,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-ginen",
@@ -2127,7 +2148,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-gospel-kreyol",
@@ -2145,26 +2166,26 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
-   "id": "rb-116ebbfd-e9d7-43c2-b4a0-534ca5bf125f",
-   "n": "Radio Haiti Fusion",
+   "id": "rb-zeno-radio-haiti-fusion",
+   "n": "Radio haiti Fusion",
    "urls": [
+    "https://stream.zeno.fm/3mu16y6haxhvv",
     "https://stream.zeno.fm/4s5c0vercseuv"
    ],
-   "site": "",
-   "favicon": "",
+   "site": "https://zeno.fm/radio/radio-haiti-fusion/",
+   "favicon": "https://images.zeno.fm/iOTF_VFuCxpppFYRBRoYWZ6zHc5aO7wFtX3gPUA10tc/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRGd1NjZpb0FvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJREl5dmkyMHdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MDYwNDc2OTAwMA",
    "votes": 0,
    "tags": [
-    "florida",
-    "usa"
+    "Music"
    ],
-   "ville": "Florida",
-   "pays": "US",
-   "codec": "MP3",
+   "ville": "",
+   "pays": "",
+   "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-haiti-fusion-105-3-fm-dgyo",
@@ -2182,7 +2203,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-haiti-publicite",
@@ -2200,7 +2221,7 @@
    "pays": "",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-haiti-sans-frontieres",
@@ -2218,7 +2239,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-haiti-soukem",
@@ -2236,7 +2257,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-haiti-vibe",
@@ -2254,7 +2275,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-hispaniola-jacmel",
@@ -2272,7 +2293,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 160,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-ibo-98-5fm",
@@ -2308,7 +2329,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-dcb55b65-2ea3-425a-a23f-a97a6e7897ca",
@@ -2328,7 +2349,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-jesifra-fm-98-7-cap-haitien",
@@ -2346,7 +2367,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-kiss-fm-gonaives",
@@ -2364,7 +2385,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-kompaparis",
@@ -2382,7 +2403,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-kompas-fm-105-8",
@@ -2400,7 +2421,7 @@
    "pays": "",
    "codec": "",
    "debit": 0,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-konpa-direk",
@@ -2418,7 +2439,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radiolafamiliahaiti",
@@ -2436,7 +2457,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-la-vallee-de-jacmelpg5rxhhu6mruv",
@@ -2454,7 +2475,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-la-voix-de-l-evangile",
@@ -2472,7 +2493,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-lakay-107-5",
@@ -2490,7 +2511,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-lakay-info-509",
@@ -2508,7 +2529,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-22802f58-6018-44fb-9ed6-219216d82629",
@@ -2528,7 +2549,7 @@
    "pays": "HT",
    "codec": "AAC+",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7a890566-b638-40ac-b4dd-01f6ea227102",
@@ -2548,7 +2569,7 @@
    "pays": "HT",
    "codec": "AAC",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-levanjil-fm-du-cap-haitien",
@@ -2566,7 +2587,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-levekampe-hinche",
@@ -2584,7 +2605,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-lumiere-inter",
@@ -2602,7 +2623,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-majorite-d-haiti",
@@ -2620,7 +2641,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-master-haiti-509",
@@ -2638,7 +2659,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-mega-master-input-station",
@@ -2656,7 +2677,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radiomega-haiti",
@@ -2674,7 +2695,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radiometropole",
@@ -2692,7 +2713,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-metropole-haiti",
@@ -2710,7 +2731,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 0,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-metropole-haiti-100-1",
@@ -2728,7 +2749,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 0,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-miracle-fm-haiti",
@@ -2746,7 +2767,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 320,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-61c1b15a-e301-4c3b-b810-05864baffcce",
@@ -2766,7 +2787,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 48,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-monumental-haiti",
@@ -2784,7 +2805,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-my-haiti-online",
@@ -2802,7 +2823,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-nationale-d-haiti-master-input-station",
@@ -2820,7 +2841,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-new-star-haiti",
@@ -2838,7 +2859,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7320a734-c75b-48c7-9814-5e3dc0dfd85a",
@@ -2858,7 +2879,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-nirvanay88phu7w7eeuv",
@@ -2876,7 +2897,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 112,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-nostalji-ayiti",
@@ -2894,7 +2915,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-oriental-fmencn6b5mzneuv",
@@ -2912,7 +2933,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 112,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-original-fm-jacmel",
@@ -2948,7 +2969,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-4f6438dc-72ab-47ff-8769-85ce3f5c7907",
@@ -2968,7 +2989,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 192,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-pasyon-konpa",
@@ -2986,7 +3007,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radioplatinumfm",
@@ -3004,7 +3025,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-potorik-fm-haiti",
@@ -3022,7 +3043,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-priorite-haiti",
@@ -3040,7 +3061,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-progressisted-haiti",
@@ -3058,7 +3079,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radioreflexehaiti",
@@ -3076,7 +3097,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7368c5e7-a3d0-44d3-909d-da7636049e0e",
@@ -3096,7 +3117,7 @@
    "pays": "HT",
    "codec": "AAC+",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-revolution-haiti",
@@ -3114,7 +3135,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-rfm-haiti-master-input",
@@ -3132,7 +3153,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-sensation-kompa",
@@ -3150,7 +3171,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-shalom-haiti",
@@ -3168,7 +3189,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 320,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-155bf556-cde3-4298-ba40-c38a268b55f1",
@@ -3188,7 +3209,25 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
+  },
+  {
+   "id": "rb-zeno-radio-star-fm-b8zz",
+   "n": "Radio Star Fm",
+   "urls": [
+    "https://stream.zeno.fm/ypny1y29938uv"
+   ],
+   "site": "https://zeno.fm/radio/radio-star-fm-b8zz/",
+   "favicon": "https://images.zeno.fm/pz_xS9z0J1frd5PWKrMLEj5SLAh--s5h-iW2-tAN1eY/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3c1c1BIeVFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3d1OV9tOUFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4NDM0MDU2MzAwMA",
+   "votes": 0,
+   "tags": [
+    "General"
+   ],
+   "ville": "",
+   "pays": "HT",
+   "codec": "",
+   "debit": 192,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-mvp-radio-haititpthezyhc3quv",
@@ -3206,7 +3245,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-super-xtra-fm-des-gonaives",
@@ -3242,27 +3281,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
-  },
-  {
-   "id": "rb-35fe3b5b-be2e-4b12-90e9-0af247e8decc",
-   "n": "Radio Télé Amazone 90.9 FM",
-   "urls": [
-    "https://stream.zeno.fm/vtykp2narmzuv"
-   ],
-   "site": "",
-   "favicon": "https://ui-avatars.com/api/?name=Radio+T%C3%A9l%C3%A9+Amazone+90.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-   "votes": 0,
-   "tags": [
-    "central-america",
-    "haiti",
-    "ht"
-   ],
-   "ville": "Haiti",
-   "pays": "HT",
-   "codec": "MP3",
-   "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rtchaiti",
@@ -3280,7 +3299,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 112,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-conscience-haitienne",
@@ -3298,7 +3317,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-dynamic-haiti",
@@ -3316,7 +3335,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-emancipation",
@@ -3334,7 +3353,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-ginen",
@@ -3352,7 +3371,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-eb350787-ea12-41b4-a8f8-1a1c753996c8",
@@ -3372,7 +3391,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-haiti-telehaiti-com",
@@ -3390,7 +3409,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-haiti-22",
@@ -3408,7 +3427,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-humilite",
@@ -3426,7 +3445,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-imagination-haiti",
@@ -3444,7 +3463,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-4a4ea1ec-fb88-4704-907d-98609c8ac7c0",
@@ -3464,7 +3483,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-lambi-kreyol",
@@ -3482,7 +3501,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-max-haiti",
@@ -3500,7 +3519,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-f98b79f9-d085-42fd-88c3-db48225e3e08",
@@ -3520,7 +3539,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-mileneire",
@@ -3538,7 +3557,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-188f9092-e812-4803-b1fa-5f24ee31ee26",
@@ -3559,7 +3578,7 @@
    "pays": "US",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-5e1026c1-2931-4a14-9ebd-6a77d3a6115e",
@@ -3579,7 +3598,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-synergie-fm-haiti",
@@ -3597,7 +3616,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-d8e9e6fe-02db-4231-aa37-250fe27d0b3d",
@@ -3617,7 +3636,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-7a99774a-a9f9-4744-92b1-7c2b94e243de",
@@ -3637,7 +3656,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-victoire",
@@ -3655,7 +3674,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-yakimel-FM-Jacmel",
@@ -3673,7 +3692,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tele-zenith",
@@ -3691,7 +3710,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-telehaiti-live",
@@ -3709,26 +3728,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
-  },
-  {
-   "id": "rb-zeno-radio-television-haitiana",
-   "n": "Radio Télévision Haitiana",
-   "urls": [
-    "https://stream.zeno.fm/1x6xtk7g7s8uv",
-    "https://stream.zeno.fm/fcckxk7g7s8uv"
-   ],
-   "site": "https://zeno.fm/radio/radio-television-haitiana/",
-   "favicon": "https://images.zeno.fm/MAWv7lzJfGNfD9EojrAWzMApAxbc7zWA0wQb0_o0vJA/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ2d3SXYwdmdvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dvdkt0cGdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY5NTU5ODMxODAwMA",
-   "votes": 0,
-   "tags": [
-    "General"
-   ],
-   "ville": "",
-   "pays": "",
-   "codec": "",
-   "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-340f34ce-5370-4ee0-b71e-cb4b116d937c",
@@ -3748,7 +3748,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tropical-inter",
@@ -3766,7 +3766,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-tropikalcaphaitien",
@@ -3784,7 +3784,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-tv-haitian-voice-inter",
@@ -3802,7 +3802,7 @@
    "pays": "",
    "codec": "",
    "debit": 112,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-twm-master-input-station",
@@ -3820,7 +3820,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-Radio-Valorisation-Haiti",
@@ -3838,7 +3838,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-express-konpa",
@@ -3856,7 +3856,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-b338d10d-ed68-4a4f-8a29-89295a930cf7",
@@ -3876,7 +3876,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 80,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-vision-2000-101-7-sud",
@@ -3912,7 +3912,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-moderne-fmrka68xk7fd0uv",
@@ -3930,7 +3930,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-voix-de-l-esperance",
@@ -3948,7 +3948,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-voix-des-elus",
@@ -3966,17 +3966,17 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
-   "id": "rb-zeno-radiovwahaitien",
+   "id": "rb-zeno-radiovwahaitienz4vmq4ddfq8uv",
    "n": "radiovwahaitien",
    "urls": [
-    "https://stream.zeno.fm/yewab1cdfq8uv",
-    "https://stream.zeno.fm/ut5hq4ddfq8uv"
+    "https://stream.zeno.fm/ut5hq4ddfq8uv",
+    "https://stream.zeno.fm/yewab1cdfq8uv"
    ],
-   "site": "https://zeno.fm/radio/radiovwahaitien/",
-   "favicon": "https://images.zeno.fm/jQAtEqgWHJgHECN83w9r6t8kwyfTaGqZTurMbcFqCVs/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3ctTTJJbFFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3dtTC1NdGdvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2NTg2Mjg0NTAwMA",
+   "site": "https://zeno.fm/radio/radiovwahaitienz4vmq4ddfq8uv/",
+   "favicon": "https://images.zeno.fm/PWAAsQBHO4Ny7a86zqm_36LxT0hdo_eSxHbXTX_vPGQ/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3ctTTJJbFFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3cyTjZOd0FnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTU2NzUyNzAwMA",
    "votes": 0,
    "tags": [
     "Music"
@@ -3984,8 +3984,8 @@
    "ville": "",
    "pays": "",
    "codec": "",
-   "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "debit": 48,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radyo-konpayiti",
@@ -4003,7 +4003,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radyo-pep-la-99-1",
@@ -4020,8 +4020,26 @@
    "ville": "",
    "pays": "HT",
    "codec": "",
+   "debit": 48,
+   "ok": "2026-12-04T10:41:44.632Z"
+  },
+  {
+   "id": "rb-zeno-radyo-tele-langaj-kreyol",
+   "n": "Radyo Tele Langaj Kreyol",
+   "urls": [
+    "https://stream.zeno.fm/pj9l5nlxititv"
+   ],
+   "site": "https://zeno.fm/radio/radyo-tele-langaj-kreyol/",
+   "favicon": "https://images.zeno.fm/ALkCduTLWZWTqAw-NGA3TpOImNxcB8AGrVeNLXRprw8/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZDQ2Zjk0ZmQtMzExZi00MDk5LWFlMmQtNWQxYzBmOGExOTlmL2ltYWdlLz91PTE3Njk5OTgyMjIwMDA",
+   "votes": 0,
+   "tags": [
+    "News/Talk"
+   ],
+   "ville": "",
+   "pays": "HT",
+   "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radyo-tele-pwofonde-ayiti-rtpa",
@@ -4039,7 +4057,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radyo-tele-vwa-lakay",
@@ -4058,7 +4076,7 @@
    "pays": "",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rama-fm-haiti",
@@ -4076,7 +4094,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-regard-fm-92-7",
@@ -4112,25 +4130,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
-  },
-  {
-   "id": "rb-zeno-rolandactu",
-   "n": "Rolandactu",
-   "urls": [
-    "https://stream.zeno.fm/v16y1pdbt0hvv"
-   ],
-   "site": "https://zeno.fm/radio/rolandactu/",
-   "favicon": "https://images.zeno.fm/whEBGj-VmO8C44Pk0TPP_uEaUy-NtbLwwmlYusJuVz0/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1FudURTc3dnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJREkxZHJ6a2dvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTcwMDUzNTAwMA",
-   "votes": 0,
-   "tags": [
-    "College/University"
-   ],
-   "ville": "",
-   "pays": "HT",
-   "codec": "",
-   "debit": 128,
-   "ok": "2026-12-01T09:58:59.475Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-754a6592-3e72-4dd7-a542-919d0e2fdb27",
@@ -4149,7 +4149,7 @@
    "pays": "US",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rtvf-haiti",
@@ -4166,8 +4166,8 @@
    "ville": "",
    "pays": "HT",
    "codec": "",
-   "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "debit": 224,
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rve-haiti",
@@ -4185,7 +4185,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-rvi-haiti",
@@ -4203,7 +4203,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-skymediahaiti",
@@ -4221,7 +4221,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-skyhaiti",
@@ -4239,7 +4239,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-stereo26haiti",
@@ -4257,7 +4257,7 @@
    "pays": "",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-studio26haiti",
@@ -4275,7 +4275,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 96,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-studiomax-haiti",
@@ -4293,7 +4293,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-televizyon-lakay-master-input-station",
@@ -4311,7 +4311,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-terapi-spirityel-best-haitian-gospel-station",
@@ -4329,7 +4329,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 64,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-tlr-news-talk",
@@ -4347,7 +4347,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 80,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-b0baebd9-3f74-44f6-8d60-89680b16410a",
@@ -4366,7 +4366,7 @@
    "pays": "US",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-4bfb61d1-7061-419b-9e6a-4f495078b27e",
@@ -4386,7 +4386,7 @@
    "pays": "HT",
    "codec": "MP3",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-vouzan-fm",
@@ -4422,7 +4422,7 @@
    "pays": "",
    "codec": "",
    "debit": 48,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-radio-world-hebrew-haiti",
@@ -4440,7 +4440,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   },
   {
    "id": "rb-zeno-zo-kreyol-fm",
@@ -4459,7 +4459,7 @@
    "pays": "HT",
    "codec": "",
    "debit": 128,
-   "ok": "2026-12-03T15:55:59.199Z"
+   "ok": "2026-12-04T10:41:44.632Z"
   }
  ]
 }
