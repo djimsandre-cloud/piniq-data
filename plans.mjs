@@ -1,4 +1,4 @@
-// PinIQ · robot des plans de golf (OpenStreetMap), une fois par semaine
+// PinIQ · robot des plans de golf (OpenStreetMap), toutes les 4 heures
 // 1. tous les golfs de France  2. trous cartographiés (golf=hole) rattachés à chaque golf
 // 3. plan complet de chaque golf cartographié (trous, greens, bunkers, fairways, eau, bois) dans plans/<id>.json
 // 4. data/plans.json : liste des golfs avec leur état (18 trous, 9 trous, partiel, rien) et les nouveautés de la semaine
@@ -103,4 +103,12 @@ async function main(){
   await writeFile("data/plans.json", JSON.stringify(out));
   console.log(`::notice::${golfs.length} golfs · ${withHoles.length} cartographiés · ${done} plans mis à jour${fail ? ` · ${fail} échecs` : ""}${news.length ? ` · nouveaux : ${news.filter(x => x[1] === NOW).map(x => x[0]).slice(0, 10).join(", ")}` : ""}`);
 }
-main().catch(e => { console.log(`::error::${e.message || e}`); process.exit(1); });
+// OpenStreetMap momentanément injoignable (ses serveurs publics saturent parfois) : rien n'est modifié, le passage suivant (4 h plus tard) réessaie.
+// Ce n'est un échec que si les plans n'ont plus été mis à jour depuis 2 jours (vraie panne à regarder).
+main().catch(async e => {
+  if (/ne répond pas/.test(e.message || "")){
+    let maj = 0; try { maj = Date.parse(JSON.parse(await readFile("data/plans.json", "utf8")).updated) || 0; } catch(x){}
+    if (NOW - maj < 2 * DAY){ console.log(`::warning::OpenStreetMap ne répond pas pour le moment : plans inchangés (dernière mise à jour il y a ${Math.round((NOW - maj) / 36e5)} h), nouvel essai au prochain passage`); process.exit(0); }
+  }
+  console.log(`::error::${e.message || e}`); process.exit(1);
+});
